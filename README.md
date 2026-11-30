@@ -9,6 +9,10 @@
 <!--RECENT-REPOS:START-->
 <table>
   <tr>
+    <td><a href="https://github.com/ahmed-farhanur-rashid/gradeeye"><b>gradeeye</b></a><br/><sub>Per-Threshold Calibration of Ordinal Diabetic Retinopathy Grading Under Dataset Shift</sub></td>
+    <td align="right"><sub>TeX</sub></td>
+  </tr>
+  <tr>
     <td><a href="https://github.com/ahmed-farhanur-rashid/slate-whiteboard"><b>slate-whiteboard</b></a><br/><sub>Whiteboard I built for my daily scribbles. Personal tool. Feel free to fork and use it though.</sub></td>
     <td align="right"><sub>JavaScript</sub></td>
   </tr>
@@ -20,10 +24,6 @@
     <td><a href="https://github.com/ahmed-farhanur-rashid/crumb-ai"><b>crumb-ai</b></a><br/><sub>Compact Reasoning Unit for Mamba-attention Builds (CRUMB)</sub></td>
     <td align="right"><sub>Python</sub></td>
   </tr>
-  <tr>
-    <td><a href="https://github.com/ahmed-farhanur-rashid/finchtune"><b>finchtune</b></a><br/><sub>VIsion Model Fine Tuning Platform.</sub></td>
-    <td align="right"><sub>Python</sub></td>
-  </tr>
 </table>
 <!--RECENT-REPOS:END-->
 
@@ -33,8 +33,8 @@
 
 <!--STATS-IMG:START-->
 <div align="center">
-  <img src="assets/stats.svg?v=1795791086" alt="GitHub stats" height="165" />
-  <img src="assets/top-langs.svg?v=1795791086" alt="Top languages" height="165" />
+  <img src="assets/stats.svg?v=853c90ba" alt="GitHub stats" height="165" />
+  <img src="assets/top-langs.svg?v=d1fb8f76" alt="Top languages" height="165" />
 </div>
 <!--STATS-IMG:END-->
 
