@@ -9,6 +9,10 @@
 <!--RECENT-REPOS:START-->
 <table>
   <tr>
+    <td><a href="https://github.com/ahmed-farhanur-rashid/adaptive-distribution-attention"><b>adaptive-distribution-attention</b></a><br/><sub>(Failed) Adaptive Distribution Attention (ADA) — An experimental bidirectional attention mechanism. Negative results, reproducible benchmarks, and an investigation into the limitations of compressed attention.</sub></td>
+    <td align="right"><sub>Python</sub></td>
+  </tr>
+  <tr>
     <td><a href="https://github.com/ahmed-farhanur-rashid/gradeeye"><b>gradeeye</b></a><br/><sub>Per-Threshold Calibration of Ordinal Diabetic Retinopathy Grading Under Dataset Shift</sub></td>
     <td align="right"><sub>TeX</sub></td>
   </tr>
@@ -20,10 +24,6 @@
     <td><a href="https://github.com/ahmed-farhanur-rashid/qmew"><b>qmew</b></a><br/><sub>(WiP) QMEW (Quick Multi-Endpoint Workspace): Open-source, cross-platform P2P remote desktop with LAN-first connectivity, global peer-to-peer access, and multi-device control.</sub></td>
     <td align="right"><sub>—</sub></td>
   </tr>
-  <tr>
-    <td><a href="https://github.com/ahmed-farhanur-rashid/crumb-ai"><b>crumb-ai</b></a><br/><sub>Compact Reasoning Unit for Mamba-attention Builds (CRUMB)</sub></td>
-    <td align="right"><sub>Python</sub></td>
-  </tr>
 </table>
 <!--RECENT-REPOS:END-->
 
@@ -33,8 +33,8 @@
 
 <!--STATS-IMG:START-->
 <div align="center">
-  <img src="assets/stats.svg?v=853c90ba" alt="GitHub stats" height="165" />
-  <img src="assets/top-langs.svg?v=d1fb8f76" alt="Top languages" height="165" />
+  <img src="assets/stats.svg?v=a2ccd922" alt="GitHub stats" height="165" />
+  <img src="assets/top-langs.svg?v=2bf3cb19" alt="Top languages" height="165" />
 </div>
 <!--STATS-IMG:END-->
 
