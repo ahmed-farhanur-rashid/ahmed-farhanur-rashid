@@ -9,12 +9,12 @@
 <!--RECENT-REPOS:START-->
 <table>
   <tr>
-    <td><a href="https://github.com/ahmed-farhanur-rashid/adaptive-distribution-attention"><b>adaptive-distribution-attention</b></a><br/><sub>(Failed) Adaptive Distribution Attention (ADA) — An experimental bidirectional attention mechanism. Negative results, reproducible benchmarks, and an investigation into the limitations of compressed attention.</sub></td>
+    <td><a href="https://github.com/ahmed-farhanur-rashid/gradeeye"><b>gradeeye</b></a><br/><sub>Per-Threshold Calibration of Ordinal Diabetic Retinopathy Grading Under Dataset Shift</sub></td>
     <td align="right"><sub>Python</sub></td>
   </tr>
   <tr>
-    <td><a href="https://github.com/ahmed-farhanur-rashid/gradeeye"><b>gradeeye</b></a><br/><sub>Per-Threshold Calibration of Ordinal Diabetic Retinopathy Grading Under Dataset Shift</sub></td>
-    <td align="right"><sub>TeX</sub></td>
+    <td><a href="https://github.com/ahmed-farhanur-rashid/adaptive-distribution-attention"><b>adaptive-distribution-attention</b></a><br/><sub>(Failed) Adaptive Distribution Attention (ADA) — An experimental bidirectional attention mechanism. Negative results, reproducible benchmarks, and an investigation into the limitations of compressed attention.</sub></td>
+    <td align="right"><sub>Python</sub></td>
   </tr>
   <tr>
     <td><a href="https://github.com/ahmed-farhanur-rashid/slate-whiteboard"><b>slate-whiteboard</b></a><br/><sub>Whiteboard I built for my daily scribbles. Personal tool. Feel free to fork and use it though.</sub></td>
@@ -33,8 +33,8 @@
 
 <!--STATS-IMG:START-->
 <div align="center">
-  <img src="assets/stats.svg?v=a2ccd922" alt="GitHub stats" height="165" />
-  <img src="assets/top-langs.svg?v=2bf3cb19" alt="Top languages" height="165" />
+  <img src="assets/stats.svg?v=4e718e3a" alt="GitHub stats" height="165" />
+  <img src="assets/top-langs.svg?v=c5e25be6" alt="Top languages" height="165" />
 </div>
 <!--STATS-IMG:END-->
 
