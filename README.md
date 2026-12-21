@@ -33,7 +33,7 @@
 
 <!--STATS-IMG:START-->
 <div align="center">
-  <img src="assets/stats.svg?v=4e718e3a" alt="GitHub stats" height="165" />
+  <img src="assets/stats.svg?v=dabd17c6" alt="GitHub stats" height="165" />
   <img src="assets/top-langs.svg?v=c5e25be6" alt="Top languages" height="165" />
 </div>
 <!--STATS-IMG:END-->
